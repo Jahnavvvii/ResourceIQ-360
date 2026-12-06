@@ -1,0 +1,163 @@
+.container {
+    padding: 1.25rem;
+    position: relative;
+}
+
+.hero {
+    background: linear-gradient(120deg, #163a63, #2563a6);
+    color: white;
+    padding: 1.6rem;
+    border-radius: 12px;
+    margin-bottom: 1.25rem;
+}
+
+.hero h1 {
+    font-size: 1.65rem;
+    font-weight: 700;
+}
+
+.hero p {
+    margin-top: 0.35rem;
+    color: #e0edff;
+}
+
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 1.25rem 0;
+}
+
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.metric {
+    background: #edf4fc;
+    color: #163a63;
+    border: 1px solid #d8e6f5;
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+.metric span, .details span {
+    display: block;
+    font-size: 0.8rem;
+}
+
+.metric strong {
+    display: block;
+    font-size: 1.8rem;
+    margin-top: 0.3rem;
+}
+
+.results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+    gap: 1rem;
+}
+
+.result-card {
+    background: white;
+    color: #163a63;
+    border: 1px solid #dce5ef;
+    border-radius: 12px;
+    padding: 1.15rem;
+    box-shadow: 0 3px 10px rgba(22, 58, 99, 0.06);
+}
+
+.result-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+
+.result-header h2 {
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+.result-header p, .muted {
+    color: #64748b;
+    font-size: 0.8rem;
+}
+
+.status {
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 0.3rem 0.6rem;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.eligible {
+    color: #166534;
+    background: #dcfce7;
+}
+
+.ineligible {
+    color: #991b1b;
+    background: #fee2e2;
+}
+
+.score {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #163a63;
+    margin-top: 1rem;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+    margin: 1rem 0;
+}
+
+.details strong {
+    font-size: 1rem;
+    color: #163a63;
+}
+
+.empty {
+    padding: 2rem;
+    text-align: center;
+    color: #64748b;
+    background: #f5f8fc;
+    border-radius: 10px;
+}
+
+.error-box {
+    padding: 1rem;
+    background: #fee2e2;
+    color: #991b1b;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.footer {
+    margin-top: 1.5rem;
+    text-align: center;
+    color: #64748b;
+    font-size: 0.75rem;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0.65rem;
+    }
+
+    .results {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 1.3rem;
+    }
+}

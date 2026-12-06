@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Project_Summary</fullName>
+    <fields>Name</fields>
+    <fields>Project_Status__c</fields>
+    <fields>Project_Priority__c</fields>
+    <fields>Project_Manager__c</fields>
+    <fields>Project_Budget__c</fields>
+    <fields>End_Date__c</fields>
+    <label>Project Summary</label>
+</CompactLayout>

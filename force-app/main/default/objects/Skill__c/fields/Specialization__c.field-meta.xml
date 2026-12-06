@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Specialization__c</fullName>
+    <label>Specialization</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Skill_Category__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Java</fullName>
+                <default>false</default>
+                <label>Java</label>
+            </value>
+            <value>
+                <fullName>Python</fullName>
+                <default>false</default>
+                <label>Python</label>
+            </value>
+            <value>
+                <fullName>Salesforce Apex</fullName>
+                <default>false</default>
+                <label>Salesforce Apex</label>
+            </value>
+            <value>
+                <fullName>Business Analysis</fullName>
+                <default>false</default>
+                <label>Business Analysis</label>
+            </value>
+            <value>
+                <fullName>CRM</fullName>
+                <default>false</default>
+                <label>CRM</label>
+            </value>
+            <value>
+                <fullName>Salesforce Administration</fullName>
+                <default>false</default>
+                <label>Salesforce Administration</label>
+            </value>
+            <value>
+                <fullName>AWS</fullName>
+                <default>false</default>
+                <label>AWS</label>
+            </value>
+            <value>
+                <fullName>Azure</fullName>
+                <default>false</default>
+                <label>Azure</label>
+            </value>
+            <value>
+                <fullName>SQL</fullName>
+                <default>false</default>
+                <label>SQL</label>
+            </value>
+            <value>
+                <fullName>Power BI</fullName>
+                <default>false</default>
+                <label>Power BI</label>
+            </value>
+            <value>
+                <fullName>Machine Learning</fullName>
+                <default>false</default>
+                <label>Machine Learning</label>
+            </value>
+            <value>
+                <fullName>Agile</fullName>
+                <default>false</default>
+                <label>Agile</label>
+            </value>
+            <value>
+                <fullName>Project Management</fullName>
+                <default>false</default>
+                <label>Project Management</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Technical</controllingFieldValue>
+            <valueName>Java</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Technical</controllingFieldValue>
+            <valueName>Python</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Technical</controllingFieldValue>
+            <valueName>Salesforce Apex</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Business</controllingFieldValue>
+            <valueName>Business Analysis</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Business</controllingFieldValue>
+            <valueName>CRM</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cloud</controllingFieldValue>
+            <valueName>Salesforce Administration</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cloud</controllingFieldValue>
+            <valueName>AWS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cloud</controllingFieldValue>
+            <valueName>Azure</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Data Analytics</controllingFieldValue>
+            <valueName>SQL</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Data Analytics</controllingFieldValue>
+            <valueName>Power BI</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Data Analytics</controllingFieldValue>
+            <valueName>Machine Learning</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Management</controllingFieldValue>
+            <valueName>Agile</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Management</controllingFieldValue>
+            <valueName>Project Management</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

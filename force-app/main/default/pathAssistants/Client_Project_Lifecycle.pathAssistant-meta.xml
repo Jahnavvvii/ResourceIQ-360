@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Projectt__c</entityName>
+    <fieldName>Project_Status__c</fieldName>
+    <masterLabel>Client Project Lifecycle</masterLabel>
+    <pathAssistantSteps>
+        <fieldNames>Project_Description__c</fieldNames>
+        <info>&lt;p&gt;Document the cancellation reason, notify stakeholders, and release allocated resources.&lt;/p&gt;</info>
+        <picklistValueName>Cancelled</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>End_Date__c</fieldNames>
+        <fieldNames>Project_Budget__c</fieldNames>
+        <info>&lt;p&gt;Verify project deliverables, finalize project costs, and release allocated consultants.&lt;/p&gt;</info>
+        <picklistValueName>Completed</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Project_Manager__c</fieldNames>
+        <fieldNames>End_Date__c</fieldNames>
+        <info>&lt;p&gt;Monitor consultant utilization, project progress, resource allocation, and delivery timelines.&lt;/p&gt;</info>
+        <picklistValueName>In Progress</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;Identify project blockers, document pending issues, and establish a plan to resume project activities.&lt;/p&gt;</info>
+        <picklistValueName>On Hold</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Project_Budget__c</fieldNames>
+        <fieldNames>Start_Date__c</fieldNames>
+        <fieldNames>End_Date__c</fieldNames>
+        <info>&lt;p&gt;Define the project scope, estimate the budget, and establish the project timeline before requesting resources.&lt;/p&gt;</info>
+        <picklistValueName>Planning</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Required_Consultants__c</fieldNames>
+        <fieldNames>Project_Manager__c</fieldNames>
+        <info>&lt;p&gt;Identify required consultants, mandatory skills, and resource availability before initiating allocation.&lt;/p&gt;</info>
+        <picklistValueName>Resource Requested</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>Client_Project</recordTypeName>
+</PathAssistant>

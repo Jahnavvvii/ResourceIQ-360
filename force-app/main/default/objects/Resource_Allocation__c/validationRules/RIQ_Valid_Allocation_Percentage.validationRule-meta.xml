@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RIQ_Valid_Allocation_Percentage</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NOT($Permission.RIQ_Bypass_Validation), OR(ISBLANK(Allocation_Percentage__c), Allocation_Percentage__c &lt; 0.01, Allocation_Percentage__c &gt; 1))</errorConditionFormula>
+    <errorMessage>Allocation percentage must be between 1 and 100.</errorMessage>
+</ValidationRule>

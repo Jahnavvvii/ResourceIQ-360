@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RIQ_Completed_Project_Protection</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NOT($Permission.RIQ_Bypass_Validation), AND(NOT(ISNEW()), ISCHANGED(Project_Status__c), ISPICKVAL(PRIORVALUE(Project_Status__c), &quot;Completed&quot;)))</errorConditionFormula>
+    <errorMessage>A completed project cannot be reopened without authorization.</errorMessage>
+</ValidationRule>

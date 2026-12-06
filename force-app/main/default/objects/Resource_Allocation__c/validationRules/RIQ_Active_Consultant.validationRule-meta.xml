@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RIQ_Active_Consultant</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NOT($Permission.RIQ_Bypass_Validation), AND(NOT(ISBLANK(Consultant__c)), OR(ISNEW(), ISCHANGED(Consultant__c)), NOT(Consultant__r.Active__c)))</errorConditionFormula>
+    <errorMessage>Only active consultants can be allocated.</errorMessage>
+</ValidationRule>

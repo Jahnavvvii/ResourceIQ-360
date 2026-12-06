@@ -1,0 +1,18 @@
+<template>
+    <div class="slds-box slds-theme_shade slds-m-bottom_medium">
+        <div class="slds-grid slds-wrap slds-grid_align-spread slds-grid_vertical-align-center">
+            <div>
+                <p class="slds-text-heading_small">
+                    Recommendation Summary
+                </p>
+                <p>{eligibleCount} eligible out of {totalCount} consultants</p>
+            </div>
+            <lightning-button
+                label="Refresh Recommendations"
+                icon-name="utility:refresh"
+                disabled={disabled}
+                onclick={handleRefresh}>
+            </lightning-button>
+        </div>
+    </div>
+</template>

@@ -1,0 +1,156 @@
+<template>
+    <lightning-card title="ResourceIQ 360 | Intelligent Matching"
+        icon-name="standard:people">
+
+        <div class="container">
+
+            <div class="hero">
+                <h1>Find the Right Talent</h1>
+                <p>Intelligent skill matching and workforce allocation</p>
+            </div>
+
+            <div class="slds-grid slds-wrap slds-gutters">
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                    <lightning-record-picker
+                        label="Select Project"
+                        placeholder="Search projects..."
+                        object-api-name="Projectt__c"
+                        value={projectId}
+                        onchange={handleProject}>
+                    </lightning-record-picker>
+                </div>
+
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                    <lightning-input
+                        type="search"
+                        label="Search Consultants"
+                        placeholder="Search name or region"
+                        onchange={handleSearch}>
+                    </lightning-input>
+                </div>
+            </div>
+
+            <div class="toolbar">
+                <lightning-input
+                    type="toggle"
+                    label="Eligible consultants only"
+                    checked={eligibleOnly}
+                    onchange={handleFilter}>
+                </lightning-input>
+
+                <lightning-button
+                    label="Find Best Matches"
+                    variant="brand"
+                    icon-name="utility:search"
+                    onclick={loadMatches}
+                    disabled={disableSearch}>
+                </lightning-button>
+            </div>
+
+            <template lwc:if={loading}>
+                <lightning-spinner
+                    alternative-text="Finding consultants"
+                    size="medium">
+                </lightning-spinner>
+            </template>
+
+            <template lwc:if={error}>
+                <div class="error-box" role="alert">
+                    {error}
+                </div>
+            </template>
+
+            <template lwc:if={hasResults}>
+                <c-resource-i-q-match-summary
+                    total-count={totalCount}
+                    eligible-count={eligibleCount}
+                    disabled={loading}
+                    onrefreshmatches={refreshMatches}>
+                </c-resource-i-q-match-summary>
+                <div class="metrics">
+                    <div class="metric">
+                        <span>Total Consultants</span>
+                        <strong>{totalCount}</strong>
+                    </div>
+                    <div class="metric">
+                        <span>Eligible Consultants</span>
+                        <strong>{eligibleCount}</strong>
+                    </div>
+                    <div class="metric">
+                        <span>Best Eligible Score</span>
+                        <strong>{bestScore}%</strong>
+                    </div>
+                </div>
+
+                <div class="results">
+                    <template for:each={filteredResults} for:item="item">
+                        <article key={item.consultantId} class="result-card">
+                            <div class="result-header">
+                                <div>
+                                    <h2>{item.consultantName}</h2>
+                                    <p>{item.region}</p>
+                                </div>
+                                <span class={item.statusClass}>
+                                    {item.statusLabel}
+                                </span>
+                            </div>
+
+                            <div class="score">
+                                {item.matchScore}%
+                            </div>
+
+                            <p class="muted">Overall Match Score</p>
+
+                            <lightning-progress-bar
+                                value={item.matchScore}
+                                size="large">
+                            </lightning-progress-bar>
+
+                            <div class="details">
+                                <div>
+                                    <span>Skill Match</span>
+                                    <strong>{item.skillScore}%</strong>
+                                </div>
+                                <div>
+                                    <span>Experience</span>
+                                    <strong>{item.experienceScore}%</strong>
+                                </div>
+                                <div>
+                                    <span>Availability</span>
+                                    <strong>{item.availability}%</strong>
+                                </div>
+                            </div>
+
+                            <lightning-button
+                                label="View Consultant"
+                                variant="neutral"
+                                data-id={item.consultantId}
+                                onclick={viewConsultant}>
+                            </lightning-button>
+                        </article>
+                    </template>
+                </div>
+
+                <template lwc:if={noFilteredResults}>
+                    <div class="empty">
+                        No consultants match your filters.
+                    </div>
+                </template>
+            </template>
+
+            <template lwc:else>
+                <template lwc:if={showEmpty}>
+                    <div class="empty">
+                        Select a project and click Find Best Matches
+                        to discover suitable consultants.
+                    </div>
+                </template>
+            </template>
+
+            <div class="footer">
+                ResourceIQ 360 | Pinnacle Advisory Partners
+            </div>
+
+        </div>
+    </lightning-card>
+</template>

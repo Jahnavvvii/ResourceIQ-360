@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingOwnerRules>
+        <fullName>RIQ_Allocation_Management</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>Allocation Management Sharing</label>
+        <sharedTo>
+            <group>RIQ_Management_Group</group>
+        </sharedTo>
+        <sharedFrom>
+            <group>RIQ_Operations_Group</group>
+        </sharedFrom>
+    </sharingOwnerRules>
+</SharingRules>
